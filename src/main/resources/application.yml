@@ -1,0 +1,32 @@
+spring:
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: "kamilnasar786@gmail.com"
+    password: "xypcpgnnlsrycfay"
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/movies?useSSL=false&serverTimezone=UTC
+    username: root
+    password: Kamil@786
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 8080
+
+project:
+  poster: posters/
+
+base:
+  url: "http://localhost:8080"
